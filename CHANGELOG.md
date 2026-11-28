@@ -11,7 +11,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - More content for the services page.
 - More photos for the gallery.
 - Replacement of the stock photo for the access control service card.
-- Website domain registration and hosting (**Afrihost**).
+
+## [1.0.0] - 2026-11-28
+
+### Official Public Release
+
+- The domain has been registered as [visionsecuritysa.co.za](visionsecurity.co.za) and finally hosted with AfriHost!
+
+### Changed
+
+- [Sitemap.xml](sitemap.xml) and [robots.txt](robots.txt) now reflect the official domain name.
+- Changed redirects in the HTML files to display clean URLs ("visionsecuritysa.co.za/about" instead of "visionsecuritysa/about.html"). 
 
 ## [0.8.0] - 2026-11-02
 

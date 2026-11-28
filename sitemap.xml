@@ -1,21 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://visionsecuritysystemssite.netlify.app/</loc>
+        <loc>https://www.visionsecuritysa.co.za/</loc>
     </url>
     <url>
-        <loc>https://visionsecuritysystemssite.netlify.app/index.html</loc>
+        <loc>https://www.visionsecuritysa.co.za/about</loc>
     </url>
     <url>
-        <loc>https://visionsecuritysystemssite.netlify.app/about.html</loc>
+        <loc>https://www.visionsecuritysa.co.za/services</loc>
     </url>
     <url>
-        <loc>https://visionsecuritysystemssite.netlify.app/services.html</loc>
+        <loc>https://www.visionsecuritysa.co.za/enquiry</loc>
     </url>
     <url>
-        <loc>https://visionsecuritysystemssite.netlify.app/enquiry.html</loc>
-    </url>
-    <url>
-        <loc>https://visionsecuritysystemssite.netlify.app/contact.html</loc>
+        <loc>https://www.visionsecuritysa.co.za/contact</loc>
     </url>
 </urlset>
