@@ -12,6 +12,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - More photos for the gallery.
 - Replacement of the stock photo for the access control service card.
 
+## [1.0.1] - 2026-12-01
+
+### Added
+
+- `<script>` tags in [index.html](index.html) containing metadata for better SEO.
+
+### Changed
+
+- Favicon changed from transparent white to black with a white background for better readability.
+- Multiple images have been compressed down to a smaller size for faster loading.
+- `<meta>` tags descriptions have been changed to better suit each individual page.
+
 ## [1.0.0] - 2026-11-28
 
 ### Official Public Release
